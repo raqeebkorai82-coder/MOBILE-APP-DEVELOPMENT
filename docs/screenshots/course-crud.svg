@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="844" viewBox="0 0 390 844">
+  <rect width="390" height="844" fill="#f8fafc"/>
+  <rect width="390" height="88" fill="#2563eb"/>
+  <text x="24" y="56" fill="white" font-size="22" font-family="Arial" font-weight="700">Course API Manager</text>
+  <g font-family="Arial">
+    <rect x="20" y="112" width="350" height="54" rx="8" fill="white" stroke="#cbd5e1"/>
+    <text x="44" y="146" fill="#475569" font-size="15">Search courses</text>
+    <rect x="20" y="192" width="350" height="112" rx="8" fill="white" stroke="#e2e8f0"/>
+    <text x="40" y="224" fill="#0f172a" font-size="16" font-weight="700">Course title from API</text>
+    <text x="40" y="250" fill="#475569" font-size="13">ID: 1</text>
+    <text x="40" y="274" fill="#475569" font-size="13">Description loaded from JSONPlaceholder...</text>
+    <text x="292" y="250" fill="#2563eb" font-size="18">✎</text>
+    <text x="328" y="250" fill="#dc2626" font-size="18">✕</text>
+    <rect x="20" y="320" width="350" height="112" rx="8" fill="white" stroke="#e2e8f0"/>
+    <text x="40" y="352" fill="#0f172a" font-size="16" font-weight="700">Another course</text>
+    <text x="40" y="378" fill="#475569" font-size="13">ID: 2</text>
+    <circle cx="330" cy="760" r="28" fill="#2563eb"/>
+    <text x="320" y="771" fill="white" font-size="28">+</text>
+  </g>
+</svg>

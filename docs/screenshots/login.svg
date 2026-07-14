@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="844" viewBox="0 0 390 844">
+  <rect width="390" height="844" fill="#f8fafc"/>
+  <rect width="390" height="88" fill="#2563eb"/>
+  <text x="24" y="56" fill="white" font-size="22" font-family="Arial" font-weight="700">Login</text>
+  <g font-family="Arial">
+    <circle cx="195" cy="148" r="44" fill="#dbeafe"/>
+    <text x="172" y="162" fill="#2563eb" font-size="42">✓</text>
+    <rect x="24" y="228" width="342" height="56" rx="8" fill="white" stroke="#cbd5e1"/>
+    <text x="40" y="262" fill="#475569" font-size="15">Email</text>
+    <rect x="24" y="300" width="342" height="56" rx="8" fill="white" stroke="#cbd5e1"/>
+    <text x="40" y="334" fill="#475569" font-size="15">Password with eye icon</text>
+    <rect x="24" y="382" width="22" height="22" rx="4" fill="white" stroke="#2563eb"/>
+    <text x="58" y="400" fill="#0f172a" font-size="15">Remember Me</text>
+    <rect x="24" y="436" width="342" height="52" rx="8" fill="#2563eb"/>
+    <text x="177" y="468" fill="white" font-size="16" font-weight="700">Login</text>
+  </g>
+</svg>
